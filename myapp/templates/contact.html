@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+  Contact
+{% endblock %}
+{% block extra_css %} 
+  <link rel="stylesheet" href="{% static 'css/contact.css' %}" />
+{% endblock %}
+
+{% block content %}
+  <nav>
+    <ul class="nav-links">
+      <li>
+        <a href="/">Home</a>
+      </li>
+      <li>
+        <a href="/about">About</a>
+      </li>
+      <li>
+        <a href="/contact">Contact</a>
+      </li>
+    </ul>
+  </nav>
+  <section class="contact-section">
+    <div class="contact-image">
+      <img src="{% static 'image/photo-1531297484001-80022131f5a1.avif' %}" alt="photo" />
+    </div>
+
+    <div class="contact-details">
+      <h1>My Contact</h1>
+
+      <p class="desc">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+
+      <ul>
+        <li>📞 8838827251</li>
+        <li>📧 shivashiva31539@gmail.com</li>
+        <li>📍 Sivagangai, Tamil Nadu, India</li>
+      </ul>
+    </div>
+  </section>
+{% endblock %}
